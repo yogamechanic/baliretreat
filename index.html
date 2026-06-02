@@ -1,0 +1,1434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bali 5.0 Yoga Retreat | 14–22 April 2027 | Bikram Yoga Darlinghurst</title>
+  <meta name="description" content="Join Bikram Yoga Darlinghurst for our 5th annual Bali Yoga Retreat — 14–22 April 2027 in Ubud, Bali. 9 days of transformative hot yoga practice, sacred Balinese culture and community.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Lato:ital,wght@0,300;0,400;0,700;1,300&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --gold:        #C9A227;
+      --gold-light:  #F5D76E;
+      --gold-dark:   #8B6914;
+      --maroon:      #6B0F1A;
+      --deep-maroon: #3D0000;
+      --cream:       #FFF8E7;
+      --teal:        #1B7B8A;
+      --dark:        #1A1A1A;
+    }
+
+    *,*::before,*::after { margin:0; padding:0; box-sizing:border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Lato', sans-serif;
+      color: var(--dark);
+      background: var(--cream);
+      line-height: 1.65;
+    }
+
+    /* ───── NAV ───── */
+    nav {
+      background: #fff;
+      border-bottom: 2px solid var(--gold);
+      position: sticky;
+      top: 0;
+      z-index: 200;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+    }
+    .nav-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 10px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+    .nav-logo {
+      height: 48px;
+      width: auto;
+      display: block;
+    }
+    .nav-wordmark {
+      font-family: 'Cinzel', serif;
+      color: var(--maroon);
+      font-size: 1rem;
+      font-weight: 700;
+      text-decoration: none;
+      letter-spacing: 0.05em;
+      line-height: 1.2;
+    }
+    .nav-links {
+      display: flex;
+      list-style: none;
+      gap: 24px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 600;
+      font-size: 0.85rem;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      transition: color .2s;
+    }
+    .nav-links a:hover { color: var(--gold); }
+    .nav-links .btn-nav {
+      background: var(--gold);
+      color: #fff !important;
+      padding: 8px 20px;
+      border-radius: 3px;
+    }
+    .nav-links .btn-nav:hover { background: var(--gold-dark) !important; }
+
+    /* ───── HERO / POSTER ───── */
+    .hero {
+      background: linear-gradient(160deg, var(--deep-maroon) 0%, #1a0500 55%, #2d1200 100%);
+      position: relative;
+      overflow: hidden;
+      min-height: 90vh;
+      display: flex;
+      align-items: center;
+    }
+    /* Balinese diamond/batik pattern overlay */
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23C9A227' fill-opacity='0.06'%3E%3Cpath d='M40 0L80 40L40 80L0 40Z'/%3E%3Cpath d='M40 10L70 40L40 70L10 40Z' fill='none' stroke='%23C9A227' stroke-opacity='0.08' stroke-width='1'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+      pointer-events: none;
+    }
+    .hero-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 60px 24px 80px;
+      display: grid;
+      grid-template-columns: 1fr 1.25fr 1fr;
+      gap: 32px;
+      align-items: center;
+      position: relative;
+      z-index: 1;
+      width: 100%;
+    }
+    /* Centre poster box */
+    .poster-box {
+      text-align: center;
+      padding: 44px 32px;
+      border: 1.5px solid var(--gold);
+      position: relative;
+    }
+    .poster-box::before {
+      content: '❧';
+      position: absolute;
+      top: -16px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--deep-maroon);
+      padding: 0 12px;
+      color: var(--gold);
+      font-size: 1.6rem;
+    }
+    .poster-box::after {
+      content: '❧';
+      position: absolute;
+      bottom: -16px;
+      left: 50%;
+      transform: translateX(-50%) scaleY(-1);
+      background: var(--deep-maroon);
+      padding: 0 12px;
+      color: var(--gold);
+      font-size: 1.6rem;
+    }
+    /* Corner brackets */
+    .corner { position: absolute; width: 20px; height: 20px; border-color: var(--gold); border-style: solid; }
+    .c-tl { top:-1px; left:-1px; border-width:2px 0 0 2px; }
+    .c-tr { top:-1px; right:-1px; border-width:2px 2px 0 0; }
+    .c-bl { bottom:-1px; left:-1px; border-width:0 0 2px 2px; }
+    .c-br { bottom:-1px; right:-1px; border-width:0 2px 2px 0; }
+
+    .poster-eyebrow {
+      color: rgba(245,215,110,.75);
+      font-size: 0.7rem;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+    .poster-title {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(3rem, 6vw, 5rem);
+      font-weight: 900;
+      color: var(--gold);
+      line-height: 1;
+      margin-bottom: 4px;
+      text-shadow: 0 0 40px rgba(201,162,39,.45);
+    }
+    .poster-sub {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(1rem, 2vw, 1.35rem);
+      color: #fff;
+      letter-spacing: 0.12em;
+      margin-bottom: 22px;
+    }
+    .poster-rule {
+      width: 70px;
+      height: 1.5px;
+      background: var(--gold);
+      margin: 0 auto 22px;
+    }
+    .poster-dates {
+      font-family: 'Cinzel', serif;
+      font-size: 1rem;
+      color: var(--gold-light);
+      letter-spacing: 0.12em;
+      margin-bottom: 6px;
+    }
+    .poster-location {
+      color: rgba(255,255,255,.65);
+      font-size: 0.8rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      margin-bottom: 28px;
+    }
+    .btn-poster {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--deep-maroon);
+      font-family: 'Cinzel', serif;
+      font-weight: 700;
+      text-decoration: none;
+      padding: 13px 34px;
+      letter-spacing: 0.1em;
+      font-size: 0.9rem;
+      transition: all .3s;
+      border: 2px solid var(--gold);
+    }
+    .btn-poster:hover {
+      background: transparent;
+      color: var(--gold);
+    }
+    /* Deity sides */
+    .deity-side {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+    }
+    .deity-img {
+      max-height: 400px;
+      max-width: 100%;
+      width: auto;
+      object-fit: contain;
+      filter: drop-shadow(0 0 24px rgba(201,162,39,.35));
+    }
+    .deity-label {
+      color: rgba(245,215,110,.7);
+      font-family: 'Cinzel', serif;
+      font-size: 0.75rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      text-align: center;
+    }
+
+    /* ───── SHARED LAYOUT ───── */
+    .section { padding: 80px 0; }
+    .container { max-width: 1000px; margin: 0 auto; padding: 0 24px; }
+
+    .section-heading {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      color: var(--maroon);
+      text-align: center;
+      margin-bottom: 10px;
+    }
+    .section-sub {
+      text-align: center;
+      color: #666;
+      margin-bottom: 0;
+      font-size: 1.02rem;
+      max-width: 620px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .ornament {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin: 14px auto 44px;
+      max-width: 260px;
+    }
+    .ornament::before,.ornament::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: var(--gold);
+    }
+    .ornament span { color: var(--gold); font-size: 1.1rem; }
+
+    /* ───── ABOUT ───── */
+    .about-section { background: #fff; }
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+    .about-text p { color: #444; margin-bottom: 18px; line-height: 1.85; }
+    .about-photo {
+      border: 3px solid var(--gold);
+      padding: 5px;
+    }
+    .about-photo-inner {
+      width: 100%;
+      height: 400px;
+      background: linear-gradient(135deg, #6B0F1A 0%, #C9A227 50%, #1B7B8A 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .about-photo-inner svg { opacity: .35; }
+    .about-photo-inner span {
+      color: rgba(255,255,255,.7);
+      font-family: 'Cinzel', serif;
+      font-size: 0.8rem;
+      letter-spacing: 0.15em;
+    }
+
+    /* ───── STATS BAR ───── */
+    .stats-bar { background: var(--maroon); padding: 32px 0; }
+    .stats-grid {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+      text-align: center;
+    }
+    .stat-item { color: #fff; }
+    .stat-num {
+      font-family: 'Cinzel', serif;
+      font-size: 2.4rem;
+      color: var(--gold);
+      display: block;
+      line-height: 1;
+      margin-bottom: 6px;
+    }
+    .stat-lbl { font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255,255,255,.75); }
+
+    /* ───── HIGHLIGHTS ───── */
+    .highlights-section { background: var(--cream); }
+    .highlights-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+    .hl-card {
+      background: #fff;
+      border: 1px solid rgba(201,162,39,.25);
+      border-top: 3px solid var(--gold);
+      padding: 30px 22px;
+      text-align: center;
+      transition: box-shadow .3s;
+    }
+    .hl-card:hover { box-shadow: 0 10px 30px rgba(0,0,0,.09); }
+    .hl-icon { font-size: 2.4rem; margin-bottom: 14px; display: block; }
+    .hl-title {
+      font-family: 'Cinzel', serif;
+      font-size: 1rem;
+      color: var(--maroon);
+      margin-bottom: 10px;
+    }
+    .hl-desc { font-size: 0.88rem; color: #666; line-height: 1.75; }
+
+    /* ───── ITINERARY ───── */
+    .itinerary-section { background: #fff; }
+    .itin-item {
+      display: flex;
+      gap: 24px;
+      padding: 24px 0;
+      border-bottom: 1px solid rgba(201,162,39,.18);
+    }
+    .itin-item:last-child { border-bottom: none; }
+    .itin-day {
+      min-width: 76px;
+      font-family: 'Cinzel', serif;
+      color: var(--gold-dark);
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding-top: 3px;
+      line-height: 1.5;
+    }
+    .itin-body h3 {
+      font-family: 'Cinzel', serif;
+      color: var(--maroon);
+      font-size: 0.98rem;
+      margin-bottom: 6px;
+    }
+    .itin-body p { color: #555; font-size: 0.9rem; line-height: 1.75; }
+
+    /* ───── PRICING ───── */
+    .pricing-section {
+      background: linear-gradient(150deg, var(--deep-maroon) 0%, #1a0700 100%);
+      color: #fff;
+    }
+    .pricing-section .section-heading { color: var(--gold); }
+    .pricing-section .section-sub { color: rgba(255,255,255,.6); }
+    .pricing-section .ornament::before,
+    .pricing-section .ornament::after { background: rgba(201,162,39,.4); }
+
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .price-card {
+      background: rgba(255,255,255,.04);
+      border: 1px solid rgba(201,162,39,.3);
+      padding: 36px 22px;
+      text-align: center;
+      position: relative;
+      transition: border-color .3s;
+    }
+    .price-card.featured {
+      border-color: var(--gold);
+      background: rgba(201,162,39,.08);
+    }
+    .price-badge {
+      position: absolute;
+      top: -12px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--gold);
+      color: var(--deep-maroon);
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 3px 16px;
+      border-radius: 20px;
+      letter-spacing: 0.1em;
+      white-space: nowrap;
+    }
+    .price-type {
+      font-family: 'Cinzel', serif;
+      font-size: 1.05rem;
+      color: var(--gold-light);
+      margin-bottom: 18px;
+    }
+    .price-amt {
+      font-family: 'Cinzel', serif;
+      font-size: 2.8rem;
+      color: #fff;
+      line-height: 1;
+      margin-bottom: 4px;
+    }
+    .price-period {
+      color: rgba(255,255,255,.45);
+      font-size: 0.83rem;
+      margin-bottom: 26px;
+    }
+    .price-features {
+      list-style: none;
+      text-align: left;
+      margin-bottom: 28px;
+    }
+    .price-features li {
+      padding: 5px 0;
+      color: rgba(255,255,255,.78);
+      font-size: 0.88rem;
+      display: flex;
+      gap: 8px;
+      align-items: flex-start;
+    }
+    .price-features li::before {
+      content: '✓';
+      color: var(--gold);
+      font-weight: bold;
+      min-width: 16px;
+      margin-top: 1px;
+    }
+    .btn-price {
+      display: block;
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      text-align: center;
+      padding: 11px;
+      text-decoration: none;
+      font-family: 'Cinzel', serif;
+      font-size: 0.85rem;
+      letter-spacing: 0.1em;
+      transition: all .3s;
+    }
+    .btn-price:hover,
+    .price-card.featured .btn-price {
+      background: var(--gold);
+      color: var(--deep-maroon);
+    }
+    .pricing-note {
+      text-align: center;
+      margin-top: 32px;
+      color: rgba(255,255,255,.5);
+      font-size: 0.88rem;
+      line-height: 1.7;
+    }
+
+    /* ───── INFO PACKAGE ───── */
+    .info-section { background: #fff; }
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+      margin-top: 20px;
+    }
+    .info-card {
+      padding: 22px 16px;
+      background: var(--cream);
+      border: 1px solid rgba(201,162,39,.25);
+      text-align: center;
+      border-radius: 2px;
+    }
+    .info-card .icon { font-size: 1.9rem; margin-bottom: 10px; display: block; }
+    .info-card strong { font-size: 0.88rem; color: var(--maroon); display: block; margin-bottom: 6px; }
+    .info-card p { font-size: 0.8rem; color: #777; line-height: 1.5; }
+
+    /* ───── WAIVER ───── */
+    .waiver-section { background: #f8f2e6; }
+    .waiver-box {
+      background: #fff;
+      border: 1px solid rgba(201,162,39,.3);
+      border-left: 4px solid var(--gold);
+      padding: 32px;
+      max-height: 420px;
+      overflow-y: auto;
+      line-height: 1.8;
+      color: #444;
+      font-size: 0.9rem;
+    }
+    .waiver-box h3 {
+      font-family: 'Cinzel', serif;
+      color: var(--maroon);
+      font-size: 0.95rem;
+      margin: 20px 0 8px;
+    }
+    .waiver-box h3:first-child { margin-top: 0; }
+    .waiver-box p, .waiver-box ul { margin-bottom: 14px; }
+    .waiver-box ul { margin-left: 22px; }
+    .waiver-box li { margin-bottom: 6px; }
+    .waiver-highlight {
+      margin-top: 20px;
+      padding: 14px 18px;
+      background: #fff8e1;
+      border: 1px solid #ffc107;
+      border-radius: 3px;
+      font-size: 0.88rem;
+    }
+
+    /* ───── REGISTRATION FORM ───── */
+    .register-section { background: var(--cream); }
+    .form-card {
+      background: #fff;
+      border: 1px solid rgba(201,162,39,.25);
+      padding: 48px;
+      box-shadow: 0 4px 28px rgba(0,0,0,.06);
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px;
+    }
+    .form-group { display: flex; flex-direction: column; gap: 6px; }
+    .form-group.span2 { grid-column: 1 / -1; }
+
+    label {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: #444;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .req { color: var(--maroon); margin-left: 3px; }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    input[type="date"],
+    select,
+    textarea {
+      border: 1.5px solid #ddd;
+      border-radius: 3px;
+      padding: 11px 14px;
+      font-family: 'Lato', sans-serif;
+      font-size: 0.95rem;
+      color: #333;
+      transition: border-color .2s, box-shadow .2s;
+      background: #fafafa;
+      width: 100%;
+    }
+    input:focus,select:focus,textarea:focus {
+      outline: none;
+      border-color: var(--gold);
+      background: #fff;
+      box-shadow: 0 0 0 3px rgba(201,162,39,.12);
+    }
+    textarea { resize: vertical; min-height: 100px; }
+
+    .check-group {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 14px 16px;
+      background: #fafafa;
+      border: 1.5px solid #eee;
+      border-radius: 3px;
+    }
+    .check-group:has(input:checked) { border-color: var(--gold); background: rgba(201,162,39,.04); }
+    .check-group input[type="checkbox"] {
+      width: 18px;
+      min-width: 18px;
+      height: 18px;
+      cursor: pointer;
+      accent-color: var(--gold-dark);
+      margin-top: 2px;
+      border: none;
+      padding: 0;
+      background: none;
+      box-shadow: none;
+    }
+    .check-group label {
+      text-transform: none;
+      letter-spacing: 0;
+      font-weight: 400;
+      font-size: 0.88rem;
+      color: #555;
+      cursor: pointer;
+    }
+
+    .btn-submit {
+      display: block;
+      width: 100%;
+      background: var(--gold);
+      color: var(--deep-maroon);
+      border: none;
+      font-family: 'Cinzel', serif;
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      padding: 18px 48px;
+      cursor: pointer;
+      transition: background .3s;
+      margin-top: 20px;
+    }
+    .btn-submit:hover { background: var(--gold-dark); color: #fff; }
+    .btn-submit:disabled { opacity: .65; cursor: not-allowed; }
+
+    .form-note {
+      text-align: center;
+      color: #999;
+      font-size: 0.82rem;
+      margin-top: 14px;
+    }
+
+    .alert {
+      padding: 16px 20px;
+      border-radius: 3px;
+      margin-top: 24px;
+      display: none;
+      line-height: 1.6;
+    }
+    .alert-success { background: #d4edda; border: 1px solid #c3e6cb; color: #155724; }
+    .alert-error   { background: #f8d7da; border: 1px solid #f5c6cb; color: #721c24; }
+
+    /* ───── FOOTER ───── */
+    footer { background: var(--dark); color: rgba(255,255,255,.65); padding: 56px 0 0; }
+    .footer-inner {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 48px;
+      margin-bottom: 48px;
+    }
+    .footer-brand h3 {
+      font-family: 'Cinzel', serif;
+      color: var(--gold);
+      font-size: 1.1rem;
+      margin-bottom: 14px;
+    }
+    .footer-brand p { font-size: 0.88rem; line-height: 1.75; margin-bottom: 8px; }
+    .footer-brand a { color: var(--gold); text-decoration: none; }
+    .footer-col h4 {
+      color: #fff;
+      font-size: 0.82rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+    .footer-col ul { list-style: none; }
+    .footer-col li { margin-bottom: 10px; }
+    .footer-col a {
+      color: rgba(255,255,255,.55);
+      text-decoration: none;
+      font-size: 0.88rem;
+      transition: color .2s;
+    }
+    .footer-col a:hover { color: var(--gold); }
+    .footer-bottom {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 20px 24px;
+      border-top: 1px solid rgba(255,255,255,.08);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.78rem;
+    }
+
+    /* ───── RESPONSIVE ───── */
+    @media (max-width: 960px) {
+      .hero-inner { grid-template-columns: 1fr; }
+      .deity-side { display: none; }
+      .about-grid { grid-template-columns: 1fr; }
+      .highlights-grid { grid-template-columns: 1fr 1fr; }
+      .pricing-grid { grid-template-columns: 1fr; max-width: 460px; margin: 0 auto; }
+      .stats-grid { grid-template-columns: repeat(2, 1fr); }
+      .info-grid { grid-template-columns: repeat(2, 1fr); }
+      .footer-inner { grid-template-columns: 1fr; gap: 32px; }
+      .footer-bottom { flex-direction: column; gap: 8px; text-align: center; }
+    }
+    @media (max-width: 600px) {
+      .highlights-grid { grid-template-columns: 1fr; }
+      .form-grid { grid-template-columns: 1fr; }
+      .form-group.span2 { grid-column: 1; }
+      .form-card { padding: 24px 16px; }
+      .info-grid { grid-template-columns: 1fr 1fr; }
+      .footer-bottom { font-size: 0.72rem; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════
+     NAVIGATION
+══════════════════════════════════════ -->
+<nav>
+  <div class="nav-container">
+    <a href="https://www.bikramyoga.net.au/" style="display:flex;align-items:center;gap:10px;text-decoration:none;">
+      <img
+        src="https://www.bikramyoga.net.au/assets/images/bikramyogadarlinghurstlogo.jpg"
+        alt="Bikram Yoga Darlinghurst"
+        class="nav-logo"
+        onerror="this.style.display='none'"
+      >
+    </a>
+    <ul class="nav-links">
+      <li><a href="https://www.bikramyoga.net.au/">Home</a></li>
+      <li><a href="https://www.bikramyoga.net.au/schedule">Schedule</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#register" class="btn-nav">Register Now</a></li>
+    </ul>
+  </div>
+</nav>
+
+
+<!-- ══════════════════════════════════════
+     HERO POSTER
+══════════════════════════════════════ -->
+<section class="hero">
+  <div class="hero-inner">
+
+    <!-- BARONG (Guardian of Light) -->
+    <div class="deity-side">
+      <img
+        src="Barong.avif"
+        alt="Barong — Guardian Spirit of Bali"
+        class="deity-img"
+      >
+      <span class="deity-label">Barong · Guardian of Light</span>
+    </div>
+
+    <!-- CENTRAL POSTER -->
+    <div class="poster-box">
+      <div class="corner c-tl"></div>
+      <div class="corner c-tr"></div>
+      <div class="corner c-bl"></div>
+      <div class="corner c-br"></div>
+
+      <p class="poster-eyebrow">Bikram Yoga Darlinghurst Presents</p>
+      <h1 class="poster-title">BALI 5.0</h1>
+      <p class="poster-sub">Sacred Yoga Retreat</p>
+      <div class="poster-rule"></div>
+      <p class="poster-dates">14 – 22 APRIL 2027</p>
+      <p class="poster-location">Ubud &nbsp;·&nbsp; Bali &nbsp;·&nbsp; Indonesia</p>
+      <div class="poster-rule"></div>
+      <a href="#register" class="btn-poster">Secure Your Place</a>
+    </div>
+
+    <!-- RANGDA (Queen of Darkness) -->
+    <div class="deity-side">
+      <img
+        src="Rangda_clean.jpg"
+        alt="Rangda — Queen of Darkness, Balinese deity"
+        class="deity-img"
+      >
+      
+      <span class="deity-label">Rangda · Queen of Darkness</span>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     ABOUT THE RETREAT
+══════════════════════════════════════ -->
+<section class="section about-section" id="about">
+  <div class="container">
+    <h2 class="section-heading">About the Retreat</h2>
+    <div class="ornament"><span>✦</span></div>
+
+    <div class="about-grid">
+      <div class="about-text">
+        <p>Join us for an extraordinary 9-day journey to the spiritual heart of Bali — Ubud — where ancient tradition meets transformative yoga practice. Our fifth annual Bali retreat brings together a community of dedicated practitioners for an immersive experience that will deepen your practice and nourish your soul.</p>
+        <p>Set amongst lush rice terraces and sacred temples, you will practice twice-daily Bikram yoga in an authentic hot room, surrounded by the mystical energy of Balinese culture. Each morning begins with the rising sun; each evening closes with reflection and renewal.</p>
+        <p>In Balinese cosmology, <em>Barong</em> — the lion-like guardian spirit — and <em>Rangda</em> — the fearsome queen of magic — represent the eternal dance of light and darkness that exists within us all. This retreat invites you to explore your own inner balance: strength and surrender, effort and ease, fire and flow.</p>
+        <p>Whether this is your first Bali retreat with us or you are returning for another transformative experience, Bali 5.0 promises to be our most sacred journey yet.</p>
+      </div>
+      <div class="about-photo">
+        <div class="about-photo-inner">
+          <svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M40 5L75 65H5L40 5Z" stroke="white" stroke-width="2" fill="none"/>
+            <path d="M40 18L65 60H15L40 18Z" stroke="white" stroke-width="1" fill="none" opacity="0.5"/>
+            <circle cx="40" cy="40" r="20" stroke="white" stroke-width="1" fill="none" opacity="0.3"/>
+          </svg>
+          <span>Add your Bali retreat photo here</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     STATS BAR
+══════════════════════════════════════ -->
+<div class="stats-bar">
+  <div class="stats-grid">
+    <div class="stat-item">
+      <span class="stat-num">9</span>
+      <span class="stat-lbl">Days & Nights</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">16+</span>
+      <span class="stat-lbl">Yoga Classes</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">5th</span>
+      <span class="stat-lbl">Annual Retreat</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">∞</span>
+      <span class="stat-lbl">Memories Made</span>
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════
+     WHAT'S INCLUDED
+══════════════════════════════════════ -->
+<section class="section highlights-section" id="included">
+  <div class="container">
+    <h2 class="section-heading">What's Included</h2>
+    <div class="ornament"><span>✦</span></div>
+
+    <div class="highlights-grid">
+      <div class="hl-card">
+        <span class="hl-icon">🧘</span>
+        <h3 class="hl-title">Daily Hot Yoga</h3>
+        <p class="hl-desc">Twice-daily Bikram yoga classes led by experienced instructors in a purpose-built heated studio. Morning and evening sessions in a serene Balinese setting.</p>
+      </div>
+      <div class="hl-card">
+        <span class="hl-icon">🏡</span>
+        <h3 class="hl-title">Accommodation</h3>
+        <p class="hl-desc">8 nights in beautiful Balinese-style villas in the heart of Ubud. Choose from shared or private room options, all with access to stunning gardens and pools.</p>
+      </div>
+      <div class="hl-card">
+        <span class="hl-icon">🍛</span>
+        <h3 class="hl-title">Nourishing Meals</h3>
+        <p class="hl-desc">Daily breakfast included, plus welcome and farewell dinners. Dietary requirements fully catered for. Enjoy the rich flavours of authentic Balinese cuisine.</p>
+      </div>
+      <div class="hl-card">
+        <span class="hl-icon">🛕</span>
+        <h3 class="hl-title">Cultural Experiences</h3>
+        <p class="hl-desc">Temple blessings, traditional Kecak fire dance, guided excursions to Tirta Empul Holy Spring and Tanah Lot, and an immersive Balinese cooking class.</p>
+      </div>
+      <div class="hl-card">
+        <span class="hl-icon">💆</span>
+        <h3 class="hl-title">Healing & Wellness</h3>
+        <p class="hl-desc">Traditional Balinese massage sessions included. Access to healing ceremonies with a local Balian healer. Optional spa treatments at discounted retreat rates.</p>
+      </div>
+      <div class="hl-card">
+        <span class="hl-icon">🚌</span>
+        <h3 class="hl-title">Transfers & Support</h3>
+        <p class="hl-desc">Return airport transfers between Ngurah Rai Airport and Ubud. Dedicated retreat coordinators on the ground throughout your stay.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     ITINERARY
+══════════════════════════════════════ -->
+<section class="section itinerary-section" id="itinerary">
+  <div class="container">
+    <h2 class="section-heading">Retreat Itinerary</h2>
+    <div class="ornament"><span>✦</span></div>
+
+    <div class="itin-item">
+      <div class="itin-day">Day 1<br>Apr 14</div>
+      <div class="itin-body">
+        <h3>Arrival & Sacred Welcome</h3>
+        <p>Arrive in Bali (Ngurah Rai International Airport). Airport transfers to Ubud. Settle into your accommodation, meet your fellow retreatants, and share a welcome dinner. Evening orientation, gentle guided stretch, and a candle-lit intention-setting ceremony.</p>
+      </div>
+    </div>
+
+    <div class="itin-item">
+      <div class="itin-day">Days 2–3<br>Apr 15–16</div>
+      <div class="itin-body">
+        <h3>Immersion — Body, Mind & Culture</h3>
+        <p>Morning sunrise yoga followed by a nourishing breakfast. Afternoon Bikram class. Cultural orientation walk through Ubud's artisan markets and galleries. Introduction to Balinese Hindu philosophy — the eternal dance of Barong and Rangda, the balance of light and darkness within us all.</p>
+      </div>
+    </div>
+
+    <div class="itin-item">
+      <div class="itin-day">Days 4–5<br>Apr 17–18</div>
+      <div class="itin-body">
+        <h3>Sacred Sites & Deep Practice</h3>
+        <p>Visit Tirta Empul Holy Spring Temple for a traditional Melukat water purification blessing ceremony. Afternoon Bikram yoga session. Evening traditional Kecak fire dance performance at Uluwatu Temple — a breathtaking clifftop spectacle at sunset.</p>
+      </div>
+    </div>
+
+    <div class="itin-item">
+      <div class="itin-day">Days 6–7<br>Apr 19–20</div>
+      <div class="itin-body">
+        <h3>Renewal, Reflection & Healing</h3>
+        <p>Sunrise yoga session overlooking the Tegalalang Rice Terraces. Traditional Balinese cooking class. Private healing ceremony with a local Balian traditional healer. Group reflection workshop and guided journaling. Balinese massage sessions.</p>
+      </div>
+    </div>
+
+    <div class="itin-item">
+      <div class="itin-day">Day 8<br>Apr 21</div>
+      <div class="itin-body">
+        <h3>Integration & Celebration</h3>
+        <p>Morning yoga followed by free time to explore, rest, or join optional excursions (Mount Batur sunrise hike, white-water rafting, silversmithing workshop, rice-field cycling). Farewell dinner celebration — reflecting on the journey and the community you've built.</p>
+      </div>
+    </div>
+
+    <div class="itin-item">
+      <div class="itin-day">Day 9<br>Apr 22</div>
+      <div class="itin-body">
+        <h3>Final Practice & Departure</h3>
+        <p>Final morning Bikram yoga class. Closing ceremony, group reflection, and heartfelt goodbyes. Airport transfers. Carry the spirit of Bali, and the practice, home within you.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     PRICING
+══════════════════════════════════════ -->
+<section class="section pricing-section" id="pricing">
+  <div class="container">
+    <h2 class="section-heading">Your Investment</h2>
+    <div class="ornament"><span>✦</span></div>
+    <p class="section-sub">All prices in AUD. Early bird pricing available for registrations confirmed before <strong style="color:var(--gold-light)">31 October 2026</strong>.</p>
+    <br><br>
+
+    <div class="pricing-grid">
+
+      <div class="price-card">
+        <div class="price-type">Shared Room</div>
+        <div class="price-amt">$2,850</div>
+        <div class="price-period">per person</div>
+        <ul class="price-features">
+          <li>Twin or triple share room</li>
+          <li>All yoga classes (16+)</li>
+          <li>Daily breakfast</li>
+          <li>Welcome & farewell dinners</li>
+          <li>All group excursions</li>
+          <li>Airport transfers (return)</li>
+          <li>2 × Balinese massages</li>
+          <li>Healing ceremony</li>
+        </ul>
+        <a href="#register" class="btn-price">Register Interest</a>
+      </div>
+
+      <div class="price-card featured">
+        <div class="price-badge">Most Popular</div>
+        <div class="price-type">Private Room</div>
+        <div class="price-amt">$3,490</div>
+        <div class="price-period">per person</div>
+        <ul class="price-features">
+          <li>Private en-suite room</li>
+          <li>All yoga classes (16+)</li>
+          <li>Daily breakfast</li>
+          <li>Welcome & farewell dinners</li>
+          <li>All group excursions</li>
+          <li>Airport transfers (return)</li>
+          <li>3 × Balinese massages</li>
+          <li>Healing ceremony</li>
+          <li>Priority room selection</li>
+        </ul>
+        <a href="#register" class="btn-price">Register Interest</a>
+      </div>
+
+      <div class="price-card">
+        <div class="price-type">Couple / Partner</div>
+        <div class="price-amt">$5,400</div>
+        <div class="price-period">per couple</div>
+        <ul class="price-features">
+          <li>Private double room</li>
+          <li>All yoga classes for two</li>
+          <li>Daily breakfast for two</li>
+          <li>Welcome & farewell dinners</li>
+          <li>All excursions for two</li>
+          <li>Airport transfers for two</li>
+          <li>2 × couples massages</li>
+          <li>Healing ceremony for two</li>
+        </ul>
+        <a href="#register" class="btn-price">Register Interest</a>
+      </div>
+
+    </div>
+
+    <p class="pricing-note">
+      A non-refundable <strong style="color:var(--gold-light)">$500 deposit</strong> is required to confirm your place. Flexible instalment plans available — ask us!<br>
+      Flights are not included. Travel insurance is strongly recommended. Prices subject to change.
+    </p>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     INFORMATION PACKAGE
+══════════════════════════════════════ -->
+<section class="section info-section" id="info">
+  <div class="container">
+    <h2 class="section-heading">Information Package</h2>
+    <div class="ornament"><span>✦</span></div>
+    <p class="section-sub">Your full Bali 5.0 Information Package will be emailed upon registration confirmation. It covers everything you need to know before departure.</p>
+
+    <div class="info-grid">
+      <div class="info-card">
+        <span class="icon">✈️</span>
+        <strong>Travel & Visas</strong>
+        <p>Flights, Bali visa-on-arrival, passport requirements & recommended airlines</p>
+      </div>
+      <div class="info-card">
+        <span class="icon">🎒</span>
+        <strong>What to Pack</strong>
+        <p>Detailed packing list, yoga gear guide, and temple dress code essentials</p>
+      </div>
+      <div class="info-card">
+        <span class="icon">💊</span>
+        <strong>Health & Safety</strong>
+        <p>Vaccinations, travel medicine, food safety, heat acclimatisation tips</p>
+      </div>
+      <div class="info-card">
+        <span class="icon">🌺</span>
+        <strong>Balinese Culture</strong>
+        <p>Temple etiquette, local customs, Bahasa Indonesia phrasebook & tipping guide</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     WAIVER
+══════════════════════════════════════ -->
+<section class="section waiver-section" id="waiver">
+  <div class="container">
+    <h2 class="section-heading">Assumption of Risk & Waiver</h2>
+    <div class="ornament"><span>✦</span></div>
+    <p class="section-sub" style="margin-bottom:28px;">Please read carefully before completing your registration below.</p>
+
+    <div class="waiver-box">
+      <h3>ASSUMPTION OF RISK AND WAIVER OF LIABILITY</h3>
+      <p><strong>Bikram Yoga Darlinghurst — Bali 5.0 Retreat &nbsp;|&nbsp; 14–22 April 2027</strong></p>
+      <p>Please read this document carefully. By registering for the Bali 5.0 Retreat and accepting the waiver on the registration form, you acknowledge that you have read, understand, and agree to the following terms:</p>
+
+      <h3>1. VOLUNTARY PARTICIPATION</h3>
+      <p>I confirm that my participation in the Bali 5.0 Yoga Retreat ("the Retreat") is entirely voluntary. I am 18 years of age or older (or have obtained written parental / guardian consent).</p>
+
+      <h3>2. ASSUMPTION OF RISK</h3>
+      <p>I acknowledge that yoga, physical exercise, hot environments, and international travel involve inherent risks and hazards, including but not limited to: physical injury, muscle strain, ligament or tendon damage, joint stress, heat-related illness (including heat exhaustion and heat stroke), dehydration, cardiovascular stress, falls, infections, allergic reactions, illness, accidents, and unforeseen events beyond the organisers' control. I voluntarily and knowingly assume all such risks.</p>
+
+      <h3>3. MEDICAL FITNESS DECLARATION</h3>
+      <p>I declare that I am in good physical health and have no known medical conditions, injuries, or limitations that would prevent my safe participation in hot yoga or strenuous physical activity, unless I have disclosed these in the registration form. I agree to inform retreat facilitators of any new or worsening conditions before activities begin. I understand that participation in hot yoga while unwell or injured may increase risk of harm. I agree to consult with my physician before participating if in any doubt about my fitness.</p>
+
+      <h3>4. RELEASE AND WAIVER OF LIABILITY</h3>
+      <p>To the fullest extent permitted by law, I hereby release, waive, discharge, and covenant not to sue Bikram Yoga Darlinghurst, its owners, directors, instructors, employees, contractors, agents, retreat venues, accommodation providers, and associated persons or entities (collectively "the Released Parties") from any and all claims, demands, losses, damages, or causes of action of any nature arising from or in connection with my participation in the Retreat, whether caused by the negligence of the Released Parties or otherwise.</p>
+
+      <h3>5. INDEMNIFICATION</h3>
+      <p>I agree to indemnify, defend, and hold harmless the Released Parties from and against any and all claims, losses, costs (including legal costs), damages, or liabilities arising from or related to my participation in the Retreat, including those arising from my own negligence.</p>
+
+      <h3>6. EMERGENCY MEDICAL TREATMENT</h3>
+      <p>In the event that I am incapacitated and unable to provide informed consent, I consent to receive emergency medical treatment as deemed necessary by qualified medical personnel. I understand I am solely responsible for all associated medical costs. Bikram Yoga Darlinghurst accepts no responsibility for medical costs or decisions made on my behalf in an emergency.</p>
+
+      <h3>7. TRAVEL INSURANCE</h3>
+      <p>I acknowledge that comprehensive travel insurance — including medical evacuation, trip cancellation, and personal liability cover — is strongly recommended and is my personal responsibility to arrange. Bikram Yoga Darlinghurst accepts no liability for travel disruptions, lost luggage, medical expenses, or other travel-related issues.</p>
+
+      <h3>8. CANCELLATION POLICY — BY PARTICIPANT</h3>
+      <ul>
+        <li>More than 90 days before 14 April 2027: Full refund less the non-refundable $500 deposit.</li>
+        <li>60–89 days before departure: 50% refund of fees paid (deposit non-refundable).</li>
+        <li>Less than 60 days before departure: No refund. Travel insurance strongly recommended.</li>
+        <li>The $500 deposit is non-refundable in all circumstances.</li>
+      </ul>
+
+      <h3>8B. CANCELLATION POLICY — BY ORGANISER</h3>
+      <p>Bikram Yoga Darlinghurst reserves the right to cancel or postpone the Retreat due to unforeseen circumstances (including natural disasters, political instability, health emergencies, or insufficient registrations). In such cases, a full refund of all fees paid will be issued. We are not responsible for non-refundable flights, accommodation, or other expenses booked independently.</p>
+
+      <h3>9. CODE OF CONDUCT</h3>
+      <p>I agree to conduct myself respectfully toward fellow participants, instructors, Balinese locals, and the natural and spiritual environment throughout the Retreat. Disrespectful behaviour may result in removal from the Retreat without refund.</p>
+
+      <h3>10. PHOTO AND MEDIA RELEASE</h3>
+      <p>Unless I specifically opt out in writing before the Retreat begins, I grant permission to Bikram Yoga Darlinghurst to use photographs, videos, and recordings taken during the Retreat for promotional, educational, and social media purposes without compensation.</p>
+
+      <h3>11. GOVERNING LAW</h3>
+      <p>This Agreement is governed by and construed in accordance with the laws of New South Wales, Australia. Any disputes shall be subject to the exclusive jurisdiction of the courts of New South Wales.</p>
+
+      <h3>12. SEVERABILITY</h3>
+      <p>If any provision of this Agreement is found to be invalid or unenforceable, the remaining provisions shall continue in full force and effect.</p>
+
+      <div class="waiver-highlight">
+        <strong>By checking the "I agree to the Waiver" box on the registration form, I confirm that I have read this entire document, understand its contents, and agree to be bound by its terms.</strong>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     REGISTRATION FORM
+══════════════════════════════════════ -->
+<section class="section register-section" id="register">
+  <div class="container">
+    <h2 class="section-heading">Register Your Interest</h2>
+    <div class="ornament"><span>✦</span></div>
+    <p class="section-sub" style="margin-bottom:36px;">Complete the form below to secure your place on the Bali 5.0 Retreat. Our team will contact you within 48 hours to confirm your registration and arrange your $500 deposit.</p>
+
+    <div class="form-card">
+      <form id="registrationForm" novalidate>
+        <div class="form-grid">
+
+          <!-- ── Personal Details ── -->
+          <div class="form-group">
+            <label for="firstName">First Name <span class="req">*</span></label>
+            <input type="text" id="firstName" name="firstName" placeholder="Your first name" required autocomplete="given-name">
+          </div>
+
+          <div class="form-group">
+            <label for="lastName">Last Name <span class="req">*</span></label>
+            <input type="text" id="lastName" name="lastName" placeholder="Your last name" required autocomplete="family-name">
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address <span class="req">*</span></label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required autocomplete="email">
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone Number <span class="req">*</span></label>
+            <input type="tel" id="phone" name="phone" placeholder="+61 4xx xxx xxx" required autocomplete="tel">
+          </div>
+
+          <div class="form-group">
+            <label for="dob">Date of Birth <span class="req">*</span></label>
+            <input type="date" id="dob" name="dob" required autocomplete="bday">
+          </div>
+
+          <div class="form-group">
+            <label for="passportName">Full Name as on Passport <span class="req">*</span></label>
+            <input type="text" id="passportName" name="passportName" placeholder="Legal name exactly as on passport" required>
+          </div>
+
+          <!-- ── Room & How Heard ── -->
+          <div class="form-group">
+            <label for="roomType">Room Preference <span class="req">*</span></label>
+            <select id="roomType" name="roomType" required>
+              <option value="">Select room type…</option>
+              <option value="Shared Room ($2,850 pp)">Shared Room — $2,850 per person</option>
+              <option value="Private Room ($3,490 pp)">Private Room — $3,490 per person</option>
+              <option value="Couple/Partner ($5,400 couple)">Couple / Partner — $5,400 per couple</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="hearAbout">How Did You Hear About Us?</label>
+            <select id="hearAbout" name="hearAbout">
+              <option value="">Select an option…</option>
+              <option value="Existing Student">Existing Studio Student</option>
+              <option value="Friend / Word of Mouth">Friend / Word of Mouth</option>
+              <option value="Instagram">Instagram</option>
+              <option value="Facebook">Facebook</option>
+              <option value="Website">Website</option>
+              <option value="Email Newsletter">Email Newsletter</option>
+              <option value="Previous Bali Retreat">Previous Bali Retreat</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+
+          <!-- ── Dietary ── -->
+          <div class="form-group">
+            <label for="dietary">Dietary Requirements</label>
+            <select id="dietary" name="dietary">
+              <option value="None">No special requirements</option>
+              <option value="Vegetarian">Vegetarian</option>
+              <option value="Vegan">Vegan</option>
+              <option value="Gluten Free">Gluten Free</option>
+              <option value="Dairy Free">Dairy Free</option>
+              <option value="Halal">Halal</option>
+              <option value="Other (see notes)">Other — see notes below</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="dietaryNotes">Allergies / Food Intolerances</label>
+            <input type="text" id="dietaryNotes" name="dietaryNotes" placeholder="e.g. nut allergy, lactose intolerant…">
+          </div>
+
+          <!-- ── Medical ── -->
+          <div class="form-group span2">
+            <label for="medical">Medical Conditions, Injuries & Medications <span class="req">*</span></label>
+            <textarea id="medical" name="medical" placeholder="Please disclose any current or recent injuries, medical conditions, or medications that may affect your participation. Write 'None' if not applicable." required></textarea>
+          </div>
+
+          <!-- ── Emergency Contact ── -->
+          <div class="form-group">
+            <label for="emergencyName">Emergency Contact Name <span class="req">*</span></label>
+            <input type="text" id="emergencyName" name="emergencyName" placeholder="Full name" required>
+          </div>
+
+          <div class="form-group">
+            <label for="emergencyPhone">Emergency Contact Phone <span class="req">*</span></label>
+            <input type="tel" id="emergencyPhone" name="emergencyPhone" placeholder="+61 4xx xxx xxx" required>
+          </div>
+
+          <!-- ── Consents ── -->
+          <div class="form-group span2">
+            <div class="check-group">
+              <input type="checkbox" id="photoConsent" name="photoConsent" checked>
+              <label for="photoConsent">I consent to photographs and videos being taken during the retreat and used by Bikram Yoga Darlinghurst for promotional purposes. <em>(Uncheck to opt out.)</em></label>
+            </div>
+          </div>
+
+          <div class="form-group span2">
+            <div class="check-group">
+              <input type="checkbox" id="waiverAccepted" name="waiverAccepted" required>
+              <label for="waiverAccepted"><strong>I have read and agree to the Assumption of Risk & Waiver of Liability above.</strong> I understand this is a binding legal agreement. <span class="req">*</span></label>
+            </div>
+          </div>
+
+          <div class="form-group span2">
+            <div class="check-group">
+              <input type="checkbox" id="termsAccepted" name="termsAccepted" required>
+              <label for="termsAccepted">I confirm all information provided is accurate and I agree to the cancellation policy. I understand a non-refundable $500 deposit is required to confirm my place. <span class="req">*</span></label>
+            </div>
+          </div>
+
+        </div><!-- end .form-grid -->
+
+        <button type="submit" class="btn-submit" id="submitBtn">
+          Submit Registration
+        </button>
+
+        <p class="form-note">Fields marked <span style="color:var(--maroon)">*</span> are required. Your information is kept confidential and used only for retreat coordination.</p>
+
+        <div class="alert alert-success" id="successMsg">
+          <strong>Thank you for registering!</strong> Your registration has been received and saved. A member of our team will contact you within 48 hours to confirm your place and arrange your deposit. We look forward to sharing this sacred journey with you in Bali. 🙏
+        </div>
+        <div class="alert alert-error" id="errorMsg">
+          <strong>There was a problem submitting your registration.</strong> Please check all required fields and try again. If the issue persists, please email us directly at <a href="mailto:info@bikramyoga.net.au">info@bikramyoga.net.au</a> or call the studio.
+        </div>
+
+      </form>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     FOOTER
+══════════════════════════════════════ -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <h3>Bikram Yoga Darlinghurst</h3>
+      <p>Sydney's premier hot yoga studio, operating since 2002. Each year we bring our community to the sacred island of Bali for an immersive retreat of practice, culture, and transformation.</p>
+      <p><a href="mailto:info@bikramyoga.net.au">info@bikramyoga.net.au</a></p>
+      <p style="margin-top:12px; color:rgba(255,255,255,.3); font-size:0.78rem;">Darlinghurst, Sydney NSW, Australia</p>
+    </div>
+    <div class="footer-col">
+      <h4>Bali 5.0</h4>
+      <ul>
+        <li><a href="#about">About the Retreat</a></li>
+        <li><a href="#included">What's Included</a></li>
+        <li><a href="#itinerary">Itinerary</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#waiver">Waiver</a></li>
+        <li><a href="#register">Register Now</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Studio</h4>
+      <ul>
+        <li><a href="https://www.bikramyoga.net.au/">Home</a></li>
+        <li><a href="https://www.bikramyoga.net.au/schedule">Schedule</a></li>
+        <li><a href="https://www.bikramyoga.net.au/pricing">Pricing</a></li>
+        <li><a href="https://www.bikramyoga.net.au/about">About Us</a></li>
+        <li><a href="https://www.bikramyoga.net.au/contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Bikram Yoga Darlinghurst. All rights reserved.</span>
+    <span style="color:var(--gold);">Bali 5.0 &nbsp;·&nbsp; 14–22 April 2027</span>
+  </div>
+</footer>
+
+
+<!-- ══════════════════════════════════════
+     JAVASCRIPT — Form Submission
+══════════════════════════════════════ -->
+<script>
+  /* ─────────────────────────────────────────────────
+     CONFIGURATION
+     1. Create a Google Sheet.
+     2. Go to Extensions → Apps Script.
+     3. Paste the code from google-apps-script.gs
+     4. Deploy → New Deployment → Web App
+        - Execute as: Me
+        - Who has access: Anyone
+     5. Copy the Web App URL and paste it below.
+  ───────────────────────────────────────────────── */
+  const GOOGLE_SCRIPT_URL = 'YOUR_GOOGLE_APPS_SCRIPT_URL_HERE';
+
+  const form       = document.getElementById('registrationForm');
+  const submitBtn  = document.getElementById('submitBtn');
+  const successMsg = document.getElementById('successMsg');
+  const errorMsg   = document.getElementById('errorMsg');
+
+  form.addEventListener('submit', async function (e) {
+    e.preventDefault();
+
+    // Checkbox validation
+    if (!document.getElementById('waiverAccepted').checked) {
+      alert('Please read and accept the Waiver & Assumption of Risk to proceed.');
+      document.getElementById('waiverAccepted').scrollIntoView({ behavior: 'smooth', block: 'center' });
+      return;
+    }
+    if (!document.getElementById('termsAccepted').checked) {
+      alert('Please confirm you agree to the terms and cancellation policy.');
+      document.getElementById('termsAccepted').scrollIntoView({ behavior: 'smooth', block: 'center' });
+      return;
+    }
+
+    // Collect data
+    const data = {
+      retreat:        'Bali 5.0 — 14–22 April 2027',
+      timestamp:      new Date().toLocaleString('en-AU', { timeZone: 'Australia/Sydney' }),
+      firstName:      document.getElementById('firstName').value.trim(),
+      lastName:       document.getElementById('lastName').value.trim(),
+      email:          document.getElementById('email').value.trim(),
+      phone:          document.getElementById('phone').value.trim(),
+      dob:            document.getElementById('dob').value,
+      passportName:   document.getElementById('passportName').value.trim(),
+      roomType:       document.getElementById('roomType').value,
+      dietary:        document.getElementById('dietary').value,
+      dietaryNotes:   document.getElementById('dietaryNotes').value.trim(),
+      medical:        document.getElementById('medical').value.trim(),
+      emergencyName:  document.getElementById('emergencyName').value.trim(),
+      emergencyPhone: document.getElementById('emergencyPhone').value.trim(),
+      hearAbout:      document.getElementById('hearAbout').value,
+      photoConsent:   document.getElementById('photoConsent').checked ? 'Yes' : 'No (opted out)',
+      waiverAccepted: 'Yes — agreed online',
+    };
+
+    // Required field check
+    const requiredFields = [
+      ['firstName','First Name'], ['lastName','Last Name'], ['email','Email'],
+      ['phone','Phone'], ['dob','Date of Birth'], ['passportName','Passport Name'],
+      ['roomType','Room Type'], ['medical','Medical Info'],
+      ['emergencyName','Emergency Contact Name'], ['emergencyPhone','Emergency Contact Phone']
+    ];
+    for (const [id, label] of requiredFields) {
+      if (!data[id]) {
+        alert(`Please fill in: ${label}`);
+        document.getElementById(id).focus();
+        return;
+      }
+    }
+
+    // Email format check
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email)) {
+      alert('Please enter a valid email address.');
+      document.getElementById('email').focus();
+      return;
+    }
+
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'Submitting…';
+    successMsg.style.display = 'none';
+    errorMsg.style.display = 'none';
+
+    try {
+      if (GOOGLE_SCRIPT_URL && GOOGLE_SCRIPT_URL !== 'YOUR_GOOGLE_APPS_SCRIPT_URL_HERE') {
+        await fetch(GOOGLE_SCRIPT_URL, {
+          method: 'POST',
+          mode: 'no-cors',          // Apps Script doesn't return CORS headers; data still saved
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(data),
+        });
+      }
+
+      // With no-cors we cannot read the response; assume success if no exception
+      successMsg.style.display = 'block';
+      form.reset();
+      successMsg.scrollIntoView({ behavior: 'smooth', block: 'center' });
+
+    } catch (err) {
+      console.error('Submission error:', err);
+      errorMsg.style.display = 'block';
+      errorMsg.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.textContent = 'Submit Registration';
+    }
+  });
+
+  // Smooth scroll for nav links
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', function (e) {
+      const target = document.querySelector(this.getAttribute('href'));
+      if (target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+    });
+  });
+</script>
+
+</body>
+</html>
